@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampoBello Bistro | Fine Italian & French Cuisine</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Proza+Libre:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --gold: #D4AF37;
+      --dark: #121212;
+      --vellum: #F9F7F2;
+    }
+
+    body {
+      font-family: 'Proza Libre', sans-serif;
+      background-color: var(--cream);
+      color: var(--charcoal);
+    }
+
+    .font-serif {
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    .gold-text {
+      color: var(--gold);
+    }
+
+    .gold-bg {
+      background-color: var(--gold);
+    }
+
+    .glass-dark {
+      background: rgba(18, 18, 18, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+    }
+
+    .hero-gradient {
+      background: linear-gradient(to bottom, rgba(18, 18, 18, 0.8), rgba(18, 18, 18, 0.4), rgba(18, 18, 18, 0.8));
+    }
+
+    .menu-dot {
+      border-bottom: 1px dotted rgba(18, 18, 18, 0.2);
+      flex-grow: 1;
+      margin: 0 10px;
+      position: relative;
+      top: -5px;
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "react/": "https://esm.sh/react@^19.2.4/",
+        "react": "https://esm.sh/react@^19.2.4",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+        "@google/genai": "https://esm.sh/@google/genai@^1.39.0",
+        "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+
+<body class="overflow-x-hidden antialiased">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>

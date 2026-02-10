@@ -1,0 +1,8 @@
+
+{
+  "name": "CampoBello Bistro - Anchorage",
+  "description": "Exquisite Italian, French, and Mediterranean cuisine in the heart of Anchorage. Specializing in seafood, fine wines, and private dining.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
